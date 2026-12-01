@@ -8,3 +8,4 @@ AOC : <https://adventofcode.com>
 - 2020 (Python)
 - 2024 (Python, Rust)
 - 2025 (Python, Rust)
+- 2026 (Rust)
