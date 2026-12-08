@@ -88,12 +88,7 @@ fn shortest_pattern_len(pattern: &str) -> usize {
 }
 
 fn part2(contents: &str) -> usize {
-    let barcode = contents
-        .lines()
-        .map(str::trim)
-        .filter(|line| !line.is_empty())
-        .collect::<Vec<_>>()
-        .join("");
+    let barcode: String = contents.lines().map(str::trim).collect();
     return shortest_pattern_len(&barcode);
 }
 
